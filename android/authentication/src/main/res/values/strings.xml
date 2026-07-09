@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">android-authentication</string>
+
+    <string name="title_sign_in">Sign In to your account</string>
+    <string name="title_sign_up">Sign Up for an account</string>
+
+    <string name="label_email_address">Email Address</string>
+    <string name="label_password">Password</string>
+    <string name="cd_show_password">Show Password</string>
+    <string name="cd_hide_password">Hide Password</string>
+
+    <string name="password_requirement_satisfied">%s, satisfied</string>
+    <string name="password_requirement_needed">%s, needed</string>
+
+    <string name="requirement_characters">At least 8 characters</string>
+    <string name="requirement_capital">At least 1 upper-case letter</string>
+    <string name="requirement_digit">At least 1 digit</string>
+
+    <string name="action_sign_up">Sign Up</string>
+    <string name="action_sign_in">Sign In</string>
+
+    <string name="action_need_account">Need an account?</string>
+    <string name="action_already_have_account">Already have an account?</string>
+
+    <string name="error_title">Whoops</string>
+    <string name="error_action">OK</string>
+
+    <string name="title_authentication">Welcome to Jrnl</string>
+    <string name="subtitle_authentication">Log your thoughts, create time to reflect and track your growth</string>
+    <string name="subtitle_sign_in">Please sign in to view your Journal.</string>
+    <string name="subtitle_sign_up">To start keeping a Journal, please sign-up for an account.</string>
+    <string name="email_address">Email Address</string>
+    <string name="password">Password</string>
+
+
+</resources>

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">entries</string>
+
+    <string name="save">Save</string>
+
+    <string name="error_saving_post">There was an error saving the post. Please try again.</string>
+
+    <string name="hint_composer">What\'s on your mind?</string>
+    <string name="new_entry">New Entry</string>
+    <string name="edit_entry">Edit Entry</string>
+</resources>

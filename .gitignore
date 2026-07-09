@@ -1,0 +1,33 @@
+*.iml
+.gradle
+.kotlin/
+local.properties
+.DS_Store
+/captures
+.externalNativeBuild
+.cxx
+
+# IDE
+.idea/
+
+# Build outputs
+**/build/
+*.apk
+*.aab
+*.ipa
+
+# Signing
+*.jks
+*.keystore
+*.pem
+*.key
+
+# Environment / secrets
+.env*
+google-services.json
+GoogleService-Info.plist
+
+# Xcode
+xcuserdata/
+DerivedData/
+Pods/

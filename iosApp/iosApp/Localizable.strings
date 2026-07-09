@@ -1,0 +1,67 @@
+/*
+  Localizable.strings
+  iosApp
+
+  Created by Joe Birch on 06/10/2024.
+  Copyright © 2024 orgName. All rights reserved.
+*/
+
+"action_has_account" = "Already have an Account?";
+"action_need_account" = "Need an Account?";
+"action_sign_up" = "Sign Up";
+"action_sign_in" = "Sign In";
+"hint_password" = "Password";
+"hint_email" = "Email Address";
+"password_requirement_uppercase_letter" = "At least 1 upper-case letter";
+"password_requirement_characters" = "At least 8 characters";
+"password_requirement_digit" = "At least 1 digit";
+"title_welcome" = "Welcome to Jrnl";
+"message_welcome" = "Log your thoughts, create time to reflect and track your growth";
+"default_error_title" = "Whoops";
+"action_ok" = "OK";
+"action_cancel" = "Cancel";
+"title_settings" = "Settings";
+"error_title" = "Something went wrong";
+"error_message" = "We couldn't load your entries";
+"action_retry" = "Try Again";
+
+"item_update_email" = "Update email address";
+"item_update_password" = "Update password";
+"item_privacy" = "Privacy policy";
+"item_terms" = "Terms & Conditions";
+"item_delete_account" = "Delete Account";
+"item_sign_out" = "Sign Out";
+"hint_email" = "Email Address";
+"hint_password" = "Password";
+
+"title_update_email" = "Update Email Address";
+"title_update_password" = "Update Password";
+"error_update_email" = "Failed to update email. Please try again.";
+"error_update_password" = "Failed to update password. Please try again.";
+"error_unknown" = "An unknown settings alert occurred.";
+
+"title_new_entry" = "New Entry";
+"title_existing_entry" = "Edit Entry";
+"hint_composer" = "What's on your mind?";
+
+"title_entries" = "Entries";
+"action_delete" = "Delete";
+"action_edit" = "Edit";
+"no_entries" = "No Entries Yet";
+"message_no_entries" = "Start your journaling journey by creating your first entry";
+
+"action_feed_cancel" = "Cancel";
+"action_feed_delete" = "Delete";
+"action_feed_ok" = "OK";
+
+
+"message_delete_feed_item" = "Are you sure you want to delete this entry?";
+"message_error_feed_item" = "There was an error handling that action. Please try again.";
+
+"section_account" = "Account";
+"section_legal" = "Legal";
+
+"action_save" = "Save";
+
+"message_update_email" = "Please enter your updated email address";
+"message_update_password" = "Please enter your updated password";

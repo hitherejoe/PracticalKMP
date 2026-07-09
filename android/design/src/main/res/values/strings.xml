@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">entries</string>
+    <string name="error_title">Whoops</string>
+    <string name="error_action">OK</string>
+    <string name="empty_entries">No entries yet, what\'s on your mind?</string>
+    <string name="error_entries_title">Something went wrong loading your entries</string>
+    <string name="error_entries_action">Try again?</string>
+</resources>

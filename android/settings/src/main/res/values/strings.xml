@@ -1,0 +1,21 @@
+<resources>
+    <string name="title_update_email">Update Email</string>
+    <string name="title_update_password">Update Password</string>
+
+    <string name="message_error_update_email">There was an error updating your email. Please try again.</string>
+    <string name="message_error_update_password">There was an error updating your password. Please try again.</string>
+
+    <string name="action_input_positive">Submit</string>
+    <string name="action_input_dismiss">Cancel</string>
+    <string name="action_alert_neutral">OK</string>
+
+    <string name="title_error">Whoops</string>
+    <string name="title_settings">Settings</string>
+
+    <string name="label_update_email">Update email address</string>
+    <string name="label_update_password">Update password</string>
+    <string name="label_privacy_policy">Privacy policy</string>
+    <string name="label_terms">Terms &amp; Conditions</string>
+    <string name="label_delete_account">Delete Account</string>
+    <string name="label_sign_out">Sign Out</string>
+</resources>
